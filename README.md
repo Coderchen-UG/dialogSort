@@ -26,9 +26,15 @@ rebuild.
 Rules are stored in UserDefaults; restart the app after changing them:
 
 ```sh
-defaults write net.erchen.DialogSort rules -dict Downloads "Hinzugefügt am" Desktop "Änderungsdatum"
-defaults write net.erchen.DialogSort defaultGroup "Art"
+defaults write de.coderchen.DialogSort rules -dict Downloads "Hinzugefügt am" Desktop "Änderungsdatum"
+defaults write de.coderchen.DialogSort defaultGroup "Art"
 ```
 
 Folders are matched by their display name, values are the menu item titles of the dialog's
 "Group by" menu in the system language.
+
+## License
+
+Copyright © 2026 Coderchen UG (haftungsbeschränkt)
+
+DialogSort is licensed under the [GNU General Public License v3.0](LICENSE).

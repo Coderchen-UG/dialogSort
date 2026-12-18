@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>net.erchen.DialogSort</string>
+    <string>de.coderchen.DialogSort</string>
     <key>CFBundleName</key>
     <string>DialogSort</string>
     <key>CFBundleDisplayName</key>

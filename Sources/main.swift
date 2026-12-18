@@ -3,7 +3,7 @@ import ApplicationServices
 import ServiceManagement
 
 // DialogSort: sets the "Group by" option of macOS open/save dialogs depending on the shown folder.
-// Rules live in UserDefaults (domain net.erchen.DialogSort):
+// Rules live in UserDefaults (domain de.coderchen.DialogSort):
 //   rules        – dictionary folder name → menu item title, e.g. {"Downloads" = "Hinzugefügt am";}
 //   defaultGroup – menu item title for all other folders, e.g. "Art"
 
