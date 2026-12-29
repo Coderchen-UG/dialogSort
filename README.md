@@ -33,6 +33,11 @@ defaults write de.coderchen.DialogSort defaultGroup "Art"
 Folders are matched by their display name, values are the menu item titles of the dialog's
 "Group by" menu in the system language.
 
+## Releases
+
+Pushing a tag `v1.2.3` creates a GitHub release (`.github/workflows/release.yml`). Its text comes from the commits since
+the last release (`scripts/release-text.sh`): `feat` as "New", `fix` as "Fixed". No built app is attached.
+
 ## License
 
 Copyright © 2026 Coderchen UG (haftungsbeschränkt)
